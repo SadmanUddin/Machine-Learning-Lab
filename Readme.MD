@@ -106,6 +106,9 @@ Machine-Learning-Lab/
 ├── Dimensionality reduction/
 │   └── Untitled-1.ipynb
 |
+├── Isolation forest/
+│   └── isolation_forest.ipynb
+|
 ├── .gitignore
 └── README.md
 ```
